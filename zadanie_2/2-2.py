@@ -1,7 +1,8 @@
-print('x y z w')
+print('x y z w result')
 for x in range(2):
     for y in range(2):
         for z in range(2):
             for w in range(2):
-                if ((x == (not(y))) <= ((x and w) == z)) == False:
-                    print(x, y, z, w)
+                f = ((x == (not(y))) <= ((x and w) == z))
+                if f == False:
+                    print(x, y, z, w, f)
